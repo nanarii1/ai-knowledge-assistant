@@ -1,0 +1,94 @@
+{
+  "questions": 10,
+  "top1_accuracy": 1.0,
+  "known_recall_at_3": 1.0,
+  "unknown_abstention_rate": 1.0,
+  "items": [
+    {
+      "question": "How do I activate my health plan?",
+      "expected": "benefits.md#p2",
+      "retrieved": [
+        "benefits.md#p2"
+      ],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "What learning allowance covers courses?",
+      "expected": "benefits.md#p3",
+      "retrieved": [
+        "benefits.md#p3"
+      ],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "How do I register multi-factor authentication?",
+      "expected": "it.md#p2",
+      "retrieved": [
+        "it.md#p2"
+      ],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "How should I report suspicious emails?",
+      "expected": "it.md#p3",
+      "retrieved": [
+        "it.md#p3"
+      ],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "What do employees do on the first day?",
+      "expected": "onboarding.md#p2",
+      "retrieved": [
+        "onboarding.md#p2",
+        "onboarding.md#p3",
+        "onboarding.md#p4"
+      ],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "When should employees schedule a meeting with their manager?",
+      "expected": "onboarding.md#p3",
+      "retrieved": [
+        "onboarding.md#p3"
+      ],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "When do I provide feedback about my onboarding experience?",
+      "expected": "onboarding.md#p4",
+      "retrieved": [
+        "onboarding.md#p4"
+      ],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "Can I get a tuition reimbursement for college?",
+      "expected": null,
+      "retrieved": [],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "astronomy galaxies telescopes",
+      "expected": null,
+      "retrieved": [],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    },
+    {
+      "question": "How can I arrange childcare subsidies?",
+      "expected": null,
+      "retrieved": [],
+      "top1_correct": true,
+      "recall_at_3_correct": true
+    }
+  ]
+}

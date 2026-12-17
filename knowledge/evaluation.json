@@ -1,0 +1,12 @@
+[
+  {"question":"How do I activate my health plan?", "expected":"benefits.md#p2"},
+  {"question":"What learning allowance covers courses?", "expected":"benefits.md#p3"},
+  {"question":"How do I register multi-factor authentication?", "expected":"it.md#p2"},
+  {"question":"How should I report suspicious emails?", "expected":"it.md#p3"},
+  {"question":"What do employees do on the first day?", "expected":"onboarding.md#p2"},
+  {"question":"When should employees schedule a meeting with their manager?", "expected":"onboarding.md#p3"},
+  {"question":"When do I provide feedback about my onboarding experience?", "expected":"onboarding.md#p4"},
+  {"question":"Can I get a tuition reimbursement for college?", "expected":null},
+  {"question":"astronomy galaxies telescopes", "expected":null},
+  {"question":"How can I arrange childcare subsidies?", "expected":null}
+]
